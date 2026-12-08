@@ -1,0 +1,21 @@
+{
+  "name": "FitnessAI Bot — ИИ-тренер в Telegram",
+  "short_name": "FitnessAI",
+  "description": "Персональный ИИ-тренер в Telegram: план тренировок и питания, дневник и анализ фото еды.",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#6366f1",
+  "background_color": "#0f172a",
+  "display": "standalone"
+}
