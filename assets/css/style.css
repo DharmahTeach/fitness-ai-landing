@@ -1505,14 +1505,14 @@ a { color: inherit; }
     color: var(--text-strong);
 }
 
-.legal-content a:not(.back-link) {
+.legal-content a:not(.back-link):not(.btn):not(.article-related__item) {
     color: var(--primary);
     text-decoration: underline;
     text-underline-offset: 3px;
     font-weight: 500;
     transition: color .15s ease;
 }
-.legal-content a:not(.back-link):hover {
+.legal-content a:not(.back-link):not(.btn):not(.article-related__item):hover {
     color: var(--primary-dark);
 }
 
@@ -2217,6 +2217,17 @@ a { color: inherit; }
 }
 .article-cta-box a:not(.btn) {
     color: #fff !important;
+}
+.article-cta-box .btn {
+    text-decoration: none;
+}
+.article-cta-box .btn--white,
+.article-cta-box .btn--white:hover {
+    color: var(--primary-dark);
+}
+.article-cta-box .btn--outline-white,
+.article-cta-box .btn--outline-white:hover {
+    color: #fff;
 }
 
 .article-faq {
