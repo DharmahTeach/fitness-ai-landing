@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6366f1">
+    <title>Дневник тренировок онлайн бесплатно — для зала и дома | FitnessAI</title>
+    <meta name="description" content="Бесплатный дневник тренировок онлайн прямо в Telegram: записывайте подходы, повторения и рабочие веса в чате, отслеживайте прогресс и выгружайте историю в PDF.">
+    <meta name="author" content="FitnessAI">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://fitness-ai.ru/workout-diary.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Дневник тренировок онлайн бесплатно — контроль прогресса с ИИ">
+    <meta property="og:description" content="Записывайте тренировки в зале и дома за 10 секунд в Telegram. ИИ-тренер видит историю подходов и обновляет программу по вашим реальным результатам.">
+    <meta property="og:image" content="https://fitness-ai.ru/assets/images/feature-workout-log.png">
+    <meta property="og:url" content="https://fitness-ai.ru/workout-diary.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="FitnessAI Bot">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Дневник тренировок онлайн бесплатно — FitnessAI Bot">
+    <meta name="twitter:description" content="Удобный дневник прогресса тренировок в Telegram для зала и дома с ИИ-анализом и экспортом в PDF.">
+    <meta name="twitter:image" content="https://fitness-ai.ru/assets/images/feature-workout-log.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/consent.js" defer></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Article",
+                "headline": "Дневник тренировок онлайн бесплатно: как вести контроль прогресса в зале и дома",
+                "description": "Руководство по ведению дневника тренировок в Telegram-боте @FitnessPlusAI_Bot: запись подходов и рабочих весов, учёт в ИИ-программе, Body Score и экспорт в PDF.",
+                "inLanguage": "ru-RU",
+                "datePublished": "2026-12-21",
+                "dateModified": "2026-12-21",
+                "mainEntityOfPage": "https://fitness-ai.ru/workout-diary.html",
+                "image": "https://fitness-ai.ru/assets/images/feature-workout-log.png",
+                "author": { "@type": "Organization", "name": "FitnessAI" },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "FitnessAI",
+                    "logo": { "@type": "ImageObject", "url": "https://fitness-ai.ru/assets/images/logo.svg" }
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://fitness-ai.ru/" },
+                    { "@type": "ListItem", "position": 2, "name": "Дневник тренировок", "item": "https://fitness-ai.ru/workout-diary.html" }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Дневник тренировок в FitnessAI действительно бесплатный?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Да. На бесплатном тарифе можно записывать до 30 тренировок в месяц — этого хватает даже при занятиях каждый день. Кроме того, благодаря Smart Quota сообщения с отчётом о тренировке в чате не тратят дневной лимит диалога с ИИ-тренером."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Можно ли записывать тренировки с рабочими весами в тренажёрном зале?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Да. Вы можете писать в свободном формате, например «жим лёжа 70 кг 4×8, тяга блока 55 кг 3×12», или фиксировать тренировку по шагам через команду /workout. Бот запоминает рабочие веса и учитывает прогрессию нагрузок."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Как выгрузить историю тренировок?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Просматривать последние записи можно в любой момент в разделе Профиль → Дневник тренировок. В тарифе Premium также доступен экспорт тренировочного дневника за 30 дней в удобный PDF-файл."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a href="#article-main" class="skip-link">Перейти к материалу</a>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container" aria-label="Основная навигация">
+            <a href="index.html" class="nav__brand">
+                <img src="assets/images/logo.svg" alt="Логотип FitnessAI Bot" class="nav__logo" width="34" height="34">
+                <span class="nav__title">FitnessAI Bot</span>
+            </a>
+            <div class="nav__legal-actions">
+                <a href="index.html" class="btn btn--ghost btn--sm">← На главную</a>
+                <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_diary" class="btn btn--primary btn--sm" target="_blank" rel="noopener">
+                    <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16l-1.61 7.59c-.12.54-.44.68-.9.42l-2.49-1.84-1.2 1.16c-.13.13-.24.24-.49.24l.18-2.56 4.63-4.18c.2-.18-.04-.28-.31-.1l-5.72 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.63-3.71c.45-.17.84.1.7.8z"/>
+                    </svg>
+                    Открыть дневник
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="article-main" class="legal-page">
+        <div class="container">
+            <article class="legal-content">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <a href="index.html">Главная</a>
+                    <span class="breadcrumbs__sep">/</span>
+                    <span>Дневник тренировок</span>
+                </nav>
+
+                <span class="article-eyebrow">Контроль прогресса · Зал и дом</span>
+                <h1>Дневник тренировок онлайн бесплатно: контроль прогресса в зале и дома в Telegram</h1>
+                <div class="last-updated">
+                    <strong>Обновлено:</strong> 21 декабря 2026 года · Время чтения: ~4 мин
+                </div>
+
+                <p class="article-lead">
+                    Без дневника тренировок легко застрять на одних и тех же весах на месяцы: через неделю уже не помнишь, сколько повторений сделал в последнем подходе. Дневник тренировок в <span class="bot-name" data-bot="@FitnessPlusAI_Bot" title="Нажмите, чтобы скопировать">@FitnessPlusAI_Bot</span> работает онлайн прямо в Telegram — записывайте подходы текстом между подходами, а ИИ-тренер сам проанализирует прогресс и скорректирует нагрузку.
+                </p>
+
+                <div class="article-toc">
+                    <div class="article-toc__title">Содержание материала</div>
+                    <ol>
+                        <li><a href="#why-diary">Зачем нужен дневник прогресса тренировок с ИИ</a></li>
+                        <li><a href="#how-to-log">Два быстрых способа записывать тренировки в зале и дома</a></li>
+                        <li><a href="#smart-plan">Как дневник влияет на ваш план тренировок и Body Score</a></li>
+                        <li><a href="#diary-comparison">Telegram-дневник тренировок vs блокнот и приложения</a></li>
+                        <li><a href="#free-limits">Что доступно бесплатно, а что в Premium</a></li>
+                        <li><a href="#faq-diary">Частые вопросы о дневнике тренировок</a></li>
+                    </ol>
+                </div>
+
+                <h2 id="why-diary">1. Зачем нужен дневник прогресса тренировок с ИИ</h2>
+                <p>
+                    Мышцы и выносливость растут только при понятной прогрессии нагрузки. Обычный бумажный блокнот или заметки в телефоне просто хранят цифры, но не подсказывают, что делать дальше. В FitnessAI дневник тренировок напрямую связан с ИИ-тренером:
+                </p>
+                <ul>
+                    <li><strong>Фиксация без рутины:</strong> не нужно искать упражнение в выпадающем списке из 500 пунктов — просто напишите «присед 80 кг 4×6, румынская тяга 60 кг 3×10».</li>
+                    <li><strong>Умный контекст:</strong> бот видит выполненные тренировки и не предлагает вам завтра снова качать ту же мышечную группу, которую вы уже нагрузили сегодня.</li>
+                    <li><strong>Контроль регулярности:</strong> каждая записанная тренировка повышает ваш индекс <strong>Body Score</strong> (регулярность даёт 40% оценки) и помогает держать серию без срывов.</li>
+                    <li><strong>Единая связка с питанием:</strong> в том же чате можно вести <a href="weight-loss-bot.html">дневник питания</a> и считать <a href="calories-by-photo.html">калории по фото</a>, чтобы видеть полную картину восстановления.</li>
+                </ul>
+
+                <h2 id="how-to-log">2. Два быстрых способа записывать тренировки в зале и дома</h2>
+                <div class="article-grid-2">
+                    <div class="article-mini-card">
+                        <h3>Прямо в чате (свободный текст)</h3>
+                        <p>Напишите ИИ-тренеру после или во время занятия: «Сегодня сделал тренировку дома: отжимания 4×15, подтягивания 4×8, планка 3×60 сек, 35 минут». Бот разберёт текст и сохранит запись. Благодаря Smart Quota это не расходует дневной лимит сообщений.</p>
+                    </div>
+                    <div class="article-mini-card">
+                        <h3>Через кнопку меню или /workout</h3>
+                        <p>Нажмите «📝 Записать тренировку» (или введите <code>/workout</code>) — выберите дату, тип нагрузки, длительность и упражнения. Также можно нажать «Начать тренировку с тренером» прямо под готовым планом.</p>
+                    </div>
+                </div>
+
+                <div class="article-callout">
+                    <div class="article-callout__title">Проверяйте технику прямо во время тренировки</div>
+                    <p>
+                        Сомневаетесь, правильно ли держите спину в приседе или тяге? Отправьте короткое видео или кружок упражнения (до 20 секунд) в чат — ИИ-тренер сделает раскадровку с таймстемпами и подскажет, что поправить.
+                    </p>
+                </div>
+
+                <h2 id="smart-plan">3. Как дневник влияет на ваш план тренировок и Body Score</h2>
+                <p>
+                    Когда вы регулярно отмечаете подходы, ваш <a href="ai-workout-plan.html">персональный план тренировок</a> перестаёт быть статичным шаблоном:
+                </p>
+                <ul>
+                    <li><strong>Авто-коррекция раз в 7 дней (Premium):</strong> бот пересобирает программу по итогам недели и прямо объясняет каждое изменение — например, «увеличил рабочий вес в жиме, т.к. 3×10 дались уверенно» или «снизил объём ног из-за пропуска среды».</li>
+                    <li><strong>Еженедельный AI-коуч:</strong> по воскресеньям бот подводит мягкий итог недели по всем вашим тренировкам и питанию.</li>
+                    <li><strong>Связка с @BodyMetrics_bot:</strong> если раз в 2–4 недели делать <a href="body-analysis-telegram.html">оценку процента жира и осанки по фото</a>, в профиле строится прогноз трансформации на 90 дней.</li>
+                </ul>
+
+                <h2 id="diary-comparison">4. Telegram-дневник тренировок vs блокнот и приложения</h2>
+                <div class="cookie-table-wrap">
+                    <table class="cookie-table">
+                        <thead>
+                            <tr>
+                                <th>Критерий</th>
+                                <th>Заметки / Excel</th>
+                                <th>Отдельные приложения</th>
+                                <th>Дневник тренировок FitnessAI</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Скорость записи в зале</strong></td>
+                                <td>Быстро, но неудобно анализировать</td>
+                                <td>Много кликов по формам</td>
+                                <td>1 сообщение в привычном Telegram</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Анализ прогресса</strong></td>
+                                <td>Только вручную</td>
+                                <td>Графики без выводов</td>
+                                <td>ИИ-тренер объясняет, где добавить вес или отдых</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Замена упражнений</strong></td>
+                                <td>Сами ищете в интернете</td>
+                                <td>Ограниченные списки</td>
+                                <td>Мгновенно в чате с учётом травм и инвентаря</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Работает без установки</strong></td>
+                                <td>Да</td>
+                                <td>Нет (App Store / Google Play)</td>
+                                <td>Да — онлайн в Telegram на iOS, Android и ПК</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 id="free-limits">5. Что доступно бесплатно, а что в Premium</h2>
+                <ul>
+                    <li><strong>Бесплатный дневник тренировок:</strong> до 30 записей тренировок в месяц (через меню или чат), 1 персональный план в неделю на 7 дней, просмотр истории в профиле и базовая консультация ИИ-тренера.</li>
+                    <li><strong>Premium (от 100 ₽ за 3 пробных дня):</strong> безлимитные записи и диалог с ИИ, планы на 30 дней, авто-обновление программы по итогам недели с разбором изменений, видео-разбор техники, экспорт дневника тренировок за 30 дней в PDF и единый доступ к @BodyMetrics_bot. Подробнее — в разделе <a href="subscription-and-payment.html">тарифов и оплаты</a>.</li>
+                </ul>
+
+                <h2 id="faq-diary">6. Частые вопросы о дневнике тренировок</h2>
+                <div class="article-faq">
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Подойдёт ли дневник для домашних тренировок без тренажёров?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Да, можно фиксировать любые тренировки дома и на улице: упражнения с собственным весом, гантелями, резинками, бег, кардио или растяжку.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Синхронизируется ли дневник между телефоном и компьютером?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Да, история привязана к вашему Telegram-аккаунту — записи мгновенно доступны на iPhone, Android и в десктопном Telegram.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Можно ли выгрузить дневник тренировок в PDF?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Да, в тарифе Premium можно экспортировать в PDF тренировочный дневник за последние 30 дней и любые сохранённые планы.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-cta-box">
+                    <h3>Начните вести дневник тренировок бесплатно</h3>
+                    <p>Откройте @FitnessPlusAI_Bot в Telegram и запишите свою первую тренировку за 10 секунд — без установки приложений и регистрации по почте.</p>
+                    <div class="article-cta-box__actions">
+                        <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_diary" class="btn btn--white" target="_blank" rel="noopener">Открыть дневник в Telegram</a>
+                        <a href="ai-workout-plan.html" class="btn btn--outline-white">Составить программу тренировок</a>
+                    </div>
+                </div>
+
+                <div class="article-related">
+                    <h2>Читайте также</h2>
+                    <div class="article-related__list">
+                        <a href="ai-workout-plan.html" class="article-related__item">
+                            <strong>Составить программу тренировок онлайн</strong>
+                            <span>Персональный план для зала и дома с учётом инвентаря, травм и видео-разбором техники.</span>
+                        </a>
+                        <a href="calories-by-photo.html" class="article-related__item">
+                            <strong>Подсчёт калорий по фото еды онлайн</strong>
+                            <span>Счётчик калорий и БЖУ по фотографии блюда прямо в Telegram.</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <img src="assets/images/logo.svg" alt="Логотип FitnessAI Bot" width="32" height="32">
+                        <span>FitnessAI Bot</span>
+                    </div>
+                    <p class="footer__description">
+                        Онлайн фитнес-тренер с ИИ в Telegram: программа тренировок, дневник питания, калории по фото и видео-разбор техники.
+                    </p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h3 class="footer__title">Материалы</h3>
+                        <a href="ai-workout-plan.html" class="footer__link">Программа тренировок онлайн</a>
+                        <a href="calories-by-photo.html" class="footer__link">Калории по фото</a>
+                        <a href="weight-loss-bot.html" class="footer__link">План и дневник питания</a>
+                        <a href="workout-diary.html" class="footer__link">Дневник тренировок</a>
+                        <a href="body-analysis-telegram.html" class="footer__link">Процент жира по фото</a>
+                        <a href="subscription-and-payment.html" class="footer__link">Тарифы и оплата</a>
+                        <a href="fitness-bot-guide.html" class="footer__link">Что такое фитнес-бот</a>
+                    </div>
+                    <div class="footer__column">
+                        <h3 class="footer__title">Продукт и поддержка</h3>
+                        <a href="index.html#features" class="footer__link">Возможности</a>
+                        <a href="index.html#pricing" class="footer__link">Тарифы</a>
+                        <a href="https://t.me/FitnessPlusAI_support_bot" class="footer__link" target="_blank" rel="noopener">Техподдержка</a>
+                        <a href="mailto:support@fitness-ai.ru" class="footer__link">Email</a>
+                    </div>
+                    <div class="footer__column">
+                        <h3 class="footer__title">Правовая информация</h3>
+                        <a href="privacy.html" class="footer__link">Политика конфиденциальности</a>
+                        <a href="terms.html" class="footer__link">Условия использования</a>
+                        <a href="cookies.html" class="footer__link">Политика cookies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2026 FitnessAI Bot. Все права защищены.</p>
+                <div class="footer__social">
+                    <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_diary" class="footer__social-link" target="_blank" rel="noopener" aria-label="Telegram FitnessAI Bot">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16l-1.61 7.59c-.12.54-.44.68-.9.42l-2.49-1.84-1.2 1.16c-.13.13-.24.24-.49.24l.18-2.56 4.63-4.18c.2-.18-.04-.28-.31-.1l-5.72 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.63-3.71c.45-.17.84.1.7.8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

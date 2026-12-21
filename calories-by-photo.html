@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6366f1">
+    <title>Подсчёт калорий по фото еды онлайн — ИИ счётчик БЖУ | FitnessAI</title>
+    <meta name="description" content="Считайте калории и БЖУ по фото еды онлайн с помощью ИИ прямо в Telegram: без установки приложений, с дневником питания и советами под вашу цель. Бесплатный старт.">
+    <meta name="author" content="FitnessAI">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://fitness-ai.ru/calories-by-photo.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Подсчёт калорий и БЖУ по фото еды онлайн — ИИ счётчик в Telegram">
+    <meta property="og:description" content="Сфотографируйте тарелку и отправьте в Telegram: нейросеть определит продукты, калории и БЖУ за 10 секунд и запишет блюдо в дневник питания.">
+    <meta property="og:image" content="https://fitness-ai.ru/assets/images/nutrition-scanner.png">
+    <meta property="og:url" content="https://fitness-ai.ru/calories-by-photo.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="FitnessAI Bot">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Подсчёт калорий по фото еды онлайн — FitnessAI Bot">
+    <meta name="twitter:description" content="ИИ счётчик калорий и БЖУ по фото прямо в Telegram без установки приложений.">
+    <meta name="twitter:image" content="https://fitness-ai.ru/assets/images/nutrition-scanner.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/consent.js" defer></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Article",
+                "headline": "Подсчёт калорий по фото еды онлайн: как работает ИИ счётчик калорий и БЖУ в Telegram",
+                "description": "Подробное руководство по подсчёту калорий и БЖУ по фото блюда через нейросеть в Telegram-боте @FitnessPlusAI_Bot: точность, советы по съёмке и ведение дневника питания.",
+                "inLanguage": "ru-RU",
+                "datePublished": "2026-12-21",
+                "dateModified": "2026-12-21",
+                "mainEntityOfPage": "https://fitness-ai.ru/calories-by-photo.html",
+                "image": "https://fitness-ai.ru/assets/images/nutrition-scanner.png",
+                "author": { "@type": "Organization", "name": "FitnessAI" },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "FitnessAI",
+                    "logo": { "@type": "ImageObject", "url": "https://fitness-ai.ru/assets/images/logo.svg" }
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://fitness-ai.ru/" },
+                    { "@type": "ListItem", "position": 2, "name": "Калории по фото", "item": "https://fitness-ai.ru/calories-by-photo.html" }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Можно ли считать калории по фото еды бесплатно?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Да. В @FitnessPlusAI_Bot анализ фото еды доступен сразу после старта в пределах бесплатного дневного лимита диалога (8 сообщений в первые 24 часа и 3 сообщения в день далее). В Premium анализ фото, автоподсчёт калорий и БЖУ в дневнике и сводка за 7 дней работают без ограничений — попробовать можно на 3 дня за 100 ₽."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Насколько точно нейросеть определяет калории и БЖУ по фотографии?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "ИИ распознаёт основные продукты и визуальный объём порции с точностью, достаточной для уверенного дефицита или набора массы. Если добавить короткую подпись к фото (например, «жарил на масле», «куриная грудка ~180 г» или «соус сметанный»), точность расчёта заметно возрастает."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Нужно ли скачивать приложение для подсчёта калорий по фото?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Нет. Счётчик калорий по фото работает онлайн прямо внутри Telegram — на iPhone, Android и компьютере. Никаких тяжёлых приложений, рекламы и сложных баз продуктов."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Сохраняются ли распознанные блюда в дневник питания?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Да. После разбора фото бот спрашивает подтверждение («да», «запиши») и добавляет приём пищи с калориями и БЖУ в ваш дневник питания. ИИ-тренер видит историю за 7 дней и учитывает её в рекомендациях."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a href="#article-main" class="skip-link">Перейти к материалу</a>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container" aria-label="Основная навигация">
+            <a href="index.html" class="nav__brand">
+                <img src="assets/images/logo.svg" alt="Логотип FitnessAI Bot" class="nav__logo" width="34" height="34">
+                <span class="nav__title">FitnessAI Bot</span>
+            </a>
+            <div class="nav__legal-actions">
+                <a href="index.html" class="btn btn--ghost btn--sm">← На главную</a>
+                <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_calories" class="btn btn--primary btn--sm" target="_blank" rel="noopener">
+                    <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16l-1.61 7.59c-.12.54-.44.68-.9.42l-2.49-1.84-1.2 1.16c-.13.13-.24.24-.49.24l.18-2.56 4.63-4.18c.2-.18-.04-.28-.31-.1l-5.72 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.63-3.71c.45-.17.84.1.7.8z"/>
+                    </svg>
+                    Посчитать по фото
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="article-main" class="legal-page">
+        <div class="container">
+            <article class="legal-content">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <a href="index.html">Главная</a>
+                    <span class="breadcrumbs__sep">/</span>
+                    <span>Калории по фото</span>
+                </nav>
+
+                <span class="article-eyebrow">ИИ счётчик калорий · Фото еды</span>
+                <h1>Подсчёт калорий по фото еды онлайн: ИИ счётчик калорий и БЖУ в Telegram</h1>
+                <div class="last-updated">
+                    <strong>Обновлено:</strong> 21 декабря 2026 года · Время чтения: ~4 мин
+                </div>
+
+                <p class="article-lead">
+                    Ручной поиск каждого ингредиента в таблице калорийности отнимает 10–15 минут в день, поэтому большинство людей бросают подсчёт уже через неделю. В <span class="bot-name" data-bot="@FitnessPlusAI_Bot" title="Нажмите, чтобы скопировать">@FitnessPlusAI_Bot</span> считать калории по фото можно онлайн прямо в Telegram: сделайте снимок тарелки, и нейросеть за секунды определит состав, ориентировочную калорийность, белки, жиры и углеводы.
+                </p>
+
+                <div class="article-toc">
+                    <div class="article-toc__title">Содержание материала</div>
+                    <ol>
+                        <li><a href="#how-it-works">Как работает подсчёт калорий и БЖУ по фото</a></li>
+                        <li><a href="#accuracy-tips">Как сделать фото, чтобы ИИ посчитал калории максимально точно</a></li>
+                        <li><a href="#vs-apps">Счётчик калорий по фото в Telegram vs обычные приложения</a></li>
+                        <li><a href="#diary-integration">Автоматическое сохранение в дневник питания и сводка за 7 дней</a></li>
+                        <li><a href="#free-premium">Бесплатный старт и безлимит в Premium</a></li>
+                        <li><a href="#faq-calories">Частые вопросы о подсчёте калорий по фото</a></li>
+                    </ol>
+                </div>
+
+                <h2 id="how-it-works">1. Как работает подсчёт калорий и БЖУ по фото</h2>
+                <p>
+                    Вам не нужно скачивать отдельное приложение для подсчёта калорий по фото, регистрироваться по почте или искать продукты по штрихкоду. Весь процесс занимает 3 шага прямо в чате:
+                </p>
+                <ol>
+                    <li><strong>Отправьте фото блюда в @FitnessPlusAI_Bot:</strong> снимите тарелку сверху или под небольшим углом. При желании добавьте короткую подпись — например, «обед, готовил на оливковом масле» или «полпорции».</li>
+                    <li><strong>Получите разбор калорий и БЖУ от ИИ:</strong> нейросеть выделит ключевые компоненты (гарнир, мясо/рыба, овощи, соусы), оценит примерный вес порции, общую калорийность и баланс белков, жиров и углеводов.</li>
+                    <li><strong>Сохраните в дневник питания одним словом:</strong> если всё верно, ответьте «да» или «запиши» — приём пищи попадёт в дневник, а ИИ-тренер подскажет, хватает ли вам белка и калорий на сегодня под вашу цель (<a href="weight-loss-bot.html">похудение</a>, поддержание или набор массы).</li>
+                </ol>
+
+                <div class="article-callout article-callout--green">
+                    <div class="article-callout__title">Не просто калькулятор, а ИИ-тренер с контекстом</div>
+                    <p>
+                        Обычный счётчик калорий по фото просто показывает сухие цифры. FitnessAI видит ваш рацион за последние 7 дней и сопоставляет его с тренировками: если вы сегодня хорошо позанимались, а белка в обеде мало — бот сразу посоветует, чем добрать норму на ужин.
+                    </p>
+                </div>
+
+                <h2 id="accuracy-tips">2. Как сделать фото, чтобы ИИ посчитал калории точнее</h2>
+                <p>
+                    Визуальная оценка порции по фотографии отлично работает для ежедневного контроля, но на точность влияют скрытые калории (масло, сахар, начинка). Четыре простых правила повышают точность расчёта:
+                </p>
+                <div class="article-grid-2">
+                    <div class="article-mini-card">
+                        <h3>Уточняйте скрытые ингредиенты</h3>
+                        <p>В подписи к фото укажите, на чём жарилось блюдо, есть ли майонез, сливочный соус или сахар в напитке. Это самый частый источник «невидимых» 150–300 ккал.</p>
+                    </div>
+                    <div class="article-mini-card">
+                        <h3>Снимайте всю тарелку целиком</h3>
+                        <p>Края тарелки или столовые приборы в кадре служат масштабом — так нейросеть точнее оценивает граммовку порции.</p>
+                    </div>
+                    <div class="article-mini-card">
+                        <h3>Разделяйте многослойные блюда</h3>
+                        <p>Если на фото суп, сэндвич или ролл, пара слов в подписи («куриный суп с лапшой», «шаурма стандартная») снизит погрешность до минимума.</p>
+                    </div>
+                    <div class="article-mini-card">
+                        <h3>Указывайте вес, если знаете его</h3>
+                        <p>В кафе или столовой часто написан вес порции в меню — допишите «250 г» к фото, и бот пересчитает БЖУ по точному весу.</p>
+                    </div>
+                </div>
+
+                <h2 id="vs-apps">3. Счётчик калорий по фото в Telegram vs обычные приложения</h2>
+                <div class="cookie-table-wrap">
+                    <table class="cookie-table">
+                        <thead>
+                            <tr>
+                                <th>Параметр</th>
+                                <th>Классические приложения (ручной ввод)</th>
+                                <th>ИИ счётчик калорий FitnessAI в Telegram</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Скорость записи обеда</strong></td>
+                                <td>2–5 минут (поиск каждого продукта и взвешивание)</td>
+                                <td>10–15 секунд (одно фото или короткая фраза в чат)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Установка и память телефона</strong></td>
+                                <td>Отдельное приложение 100–250 МБ, реклама</td>
+                                <td>Работает онлайн в Telegram на iPhone, Android и ПК</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Сложные домашние блюда</strong></td>
+                                <td>Нужно создавать рецепт вручную</td>
+                                <td>ИИ оценивает готовое блюдо прямо на тарелке</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Связка с тренировками и телом</strong></td>
+                                <td>Нет или базовый шагомер</td>
+                                <td>Единый <a href="workout-diary.html">дневник тренировок</a>, <a href="ai-workout-plan.html">план тренировок</a> и <a href="body-analysis-telegram.html">% жира по фото</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Оплата в России</strong></td>
+                                <td>Часто заблокирована или с автосписанием</td>
+                                <td>Бесплатный старт; Premium от 100 ₽ (карта РФ, СБП, Stars) без автосписания</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 id="diary-integration">4. Автоматическое сохранение в дневник питания и сводка за 7 дней</h2>
+                <p>
+                    Каждое подтверждённое фото автоматически попадает в ваш <a href="weight-loss-bot.html">дневник питания</a>. Если вы перекусили яблоком или выпили протеин и не хотите фотографировать — просто напишите об этом текстом в чат или через команду <code>/meal</code>.
+                </p>
+                <p>
+                    В разделе <strong>Профиль → Дневник питания</strong> (Premium) формируется сводка за 7 дней: средняя калорийность, средний уровень белка и короткая рекомендация с учётом вашей цели. Всё это можно выгрузить в PDF.
+                </p>
+
+                <h2 id="free-premium">5. Бесплатный старт и безлимит в Premium</h2>
+                <ul>
+                    <li><strong>Бесплатно (без карты):</strong> анализ фото еды доступен в рамках дневного лимита диалога (8 сообщений в первые 24 часа после старта, затем 3 сообщения в день), а текстовая запись еды в дневник через <code>/meal</code> и в чате (Smart Quota) вообще не тратит лимит.</li>
+                    <li><strong>В Premium (от 100 ₽ за 3 пробных дня):</strong> безлимитный подсчёт калорий и БЖУ по фото еды, автоматический расчёт КБЖУ в дневнике, сводка за 7 дней, планы питания на 30 дней и единый доступ к <a href="body-analysis-telegram.html">@BodyMetrics_bot</a>. Все платежи разовые, без автосписания. Подробнее — на странице <a href="subscription-and-payment.html">тарифов и оплаты</a>.</li>
+                </ul>
+
+                <h2 id="faq-calories">6. Частые вопросы о подсчёте калорий по фото</h2>
+                <div class="article-faq">
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Можно ли считать калории по фото еды бесплатно?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Да, сразу после запуска @FitnessPlusAI_Bot можно отправить фото блюда бесплатно (в пределах 8 приветственных сообщений в первые сутки и 3 сообщений в день далее). Для безлимитного подсчёта КБЖУ и сводок за 7 дней можно включить пробный Premium на 3 дня за 100 ₽.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Работает ли счётчик калорий по фото на iPhone и Android?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Да, сервис работает внутри Telegram на любых устройствах — iPhone, Android, Windows и macOS. Скачивать отдельное приложение не нужно.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Что делать, если я не сфотографировал еду?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Просто напишите в чат «съел на обед гречку 200 г и 2 котлеты» или нажмите кнопку «Записать приём пищи» (/meal) — бот примет и текстовый ввод.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    <h4>Важно о точности и здоровье</h4>
+                    <p>Оценка калорийности по фото носит ориентировочный характер и подходит для бытового контроля рациона. Бот не заменяет врача или диетолога.</p>
+                </div>
+
+                <div class="article-cta-box">
+                    <h3>Проверьте калорийность своего обеда по фото прямо сейчас</h3>
+                    <p>Откройте @FitnessPlusAI_Bot в Telegram и отправьте фотографию любого блюда — без установки приложений и привязки карты.</p>
+                    <div class="article-cta-box__actions">
+                        <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_calories" class="btn btn--white" target="_blank" rel="noopener">Посчитать калории по фото</a>
+                        <a href="weight-loss-bot.html" class="btn btn--outline-white">План и дневник питания</a>
+                    </div>
+                </div>
+
+                <div class="article-related">
+                    <h2>Читайте также</h2>
+                    <div class="article-related__list">
+                        <a href="weight-loss-bot.html" class="article-related__item">
+                            <strong>План и дневник питания для похудения</strong>
+                            <span>Готовое меню на неделю или месяц и умный контроль рациона в Telegram.</span>
+                        </a>
+                        <a href="workout-diary.html" class="article-related__item">
+                            <strong>Дневник тренировок онлайн бесплатно</strong>
+                            <span>Фиксация подходов, весов и прогресса в зале и дома без лишних приложений.</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <img src="assets/images/logo.svg" alt="Логотип FitnessAI Bot" width="32" height="32">
+                        <span>FitnessAI Bot</span>
+                    </div>
+                    <p class="footer__description">
+                        Онлайн фитнес-тренер с ИИ в Telegram: программа тренировок, дневник питания, калории по фото и видео-разбор техники.
+                    </p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h3 class="footer__title">Материалы</h3>
+                        <a href="ai-workout-plan.html" class="footer__link">Программа тренировок онлайн</a>
+                        <a href="calories-by-photo.html" class="footer__link">Калории по фото</a>
+                        <a href="weight-loss-bot.html" class="footer__link">План и дневник питания</a>
+                        <a href="workout-diary.html" class="footer__link">Дневник тренировок</a>
+                        <a href="body-analysis-telegram.html" class="footer__link">Процент жира по фото</a>
+                        <a href="subscription-and-payment.html" class="footer__link">Тарифы и оплата</a>
+                        <a href="fitness-bot-guide.html" class="footer__link">Что такое фитнес-бот</a>
+                    </div>
+                    <div class="footer__column">
+                        <h3 class="footer__title">Продукт и поддержка</h3>
+                        <a href="index.html#features" class="footer__link">Возможности</a>
+                        <a href="index.html#pricing" class="footer__link">Тарифы</a>
+                        <a href="https://t.me/FitnessPlusAI_support_bot" class="footer__link" target="_blank" rel="noopener">Техподдержка</a>
+                        <a href="mailto:support@fitness-ai.ru" class="footer__link">Email</a>
+                    </div>
+                    <div class="footer__column">
+                        <h3 class="footer__title">Правовая информация</h3>
+                        <a href="privacy.html" class="footer__link">Политика конфиденциальности</a>
+                        <a href="terms.html" class="footer__link">Условия использования</a>
+                        <a href="cookies.html" class="footer__link">Политика cookies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2026 FitnessAI Bot. Все права защищены.</p>
+                <div class="footer__social">
+                    <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_calories" class="footer__social-link" target="_blank" rel="noopener" aria-label="Telegram FitnessAI Bot">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16l-1.61 7.59c-.12.54-.44.68-.9.42l-2.49-1.84-1.2 1.16c-.13.13-.24.24-.49.24l.18-2.56 4.63-4.18c.2-.18-.04-.28-.31-.1l-5.72 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.63-3.71c.45-.17.84.1.7.8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

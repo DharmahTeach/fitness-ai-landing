@@ -1,8 +1,8 @@
 # FitnessAI Bot
 
-> Персональный ИИ-тренер в Telegram: план тренировок и питания, дневник питания, анализ фото еды. Работает без отдельного приложения.
+> Онлайн фитнес-тренер с ИИ в Telegram: программа тренировок для зала и дома, дневник тренировок и питания, подсчёт калорий по фото еды и видео-разбор техники упражнений. Работает без установки отдельного приложения.
 
-FitnessAI — фитнес-бот в Telegram (@FitnessPlusAI_Bot). Строит персональный план тренировок и питания под цель, опыт и ограничения. В Premium связан с @BodyMetrics_bot: учитывает % жира, осанку и пропорции (body-aware planning).
+FitnessAI — фитнес-бот в Telegram (@FitnessPlusAI_Bot). Строит персональный план тренировок и питания под цель, опыт, инвентарь и ограничения. В Premium связан с @BodyMetrics_bot: определяет % жира по фото, осанку и пропорции (body-aware planning).
 
 Сайт: https://fitness-ai.ru/
 Язык: русский
@@ -11,9 +11,10 @@ FitnessAI — фитнес-бот в Telegram (@FitnessPlusAI_Bot). Строит
 ## Продукт
 
 - Бесплатный старт без регистрации и без установки приложения
-- Персональный план тренировок и питания
-- Дневник тренировок и питания в чате
-- Premium: калории и БЖУ по фото еды, авто-обновление плана раз в 7 дней, Body Score, прогноз фигуры на 90 дней
+- Персональная программа тренировок (зал и дом) и план питания
+- Дневник тренировок и питания в чате (Smart Quota)
+- Видео-разбор техники упражнений (видео/кружок до 20 сек с раскадровкой и таймстемпами)
+- Premium: подсчёт калорий и БЖУ по фото еды, авто-обновление плана раз в 7 дней, Body Score, прогноз фигуры на 90 дней, экспорт в PDF
 - Единый Premium на FitnessAI и BodyMetrics
 
 ## Тарифы (RUB)
@@ -28,9 +29,11 @@ FitnessAI — фитнес-бот в Telegram (@FitnessPlusAI_Bot). Строит
 
 ## Материалы и руководства
 
-- ИИ-программа тренировок (зал и дом): https://fitness-ai.ru/ai-workout-plan.html
-- Бот для похудения, меню и калории по фото: https://fitness-ai.ru/weight-loss-bot.html
-- Оценка фигуры по фото в Telegram (@BodyMetrics_bot): https://fitness-ai.ru/body-analysis-telegram.html
+- Подсчёт калорий и БЖУ по фото еды онлайн: https://fitness-ai.ru/calories-by-photo.html
+- План и дневник питания для похудения онлайн бесплатно: https://fitness-ai.ru/weight-loss-bot.html
+- Составить программу тренировок онлайн (зал и дом + видео-разбор техники): https://fitness-ai.ru/ai-workout-plan.html
+- Дневник тренировок онлайн бесплатно: https://fitness-ai.ru/workout-diary.html
+- Определить процент жира и оценку фигуры по фото в Telegram (@BodyMetrics_bot): https://fitness-ai.ru/body-analysis-telegram.html
 - Тарифы, бесплатный доступ и оплата в России (без автосписаний): https://fitness-ai.ru/subscription-and-payment.html
 - Что такое фитнес-бот в Telegram и сравнение с приложениями: https://fitness-ai.ru/fitness-bot-guide.html
 
