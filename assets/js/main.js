@@ -68,7 +68,7 @@ function initMobileMenu() {
     menu.querySelectorAll('a').forEach(link => link.addEventListener('click', close));
 
     window.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-    window.addEventListener('resize', () => { if (window.innerWidth > 768) close(); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 992) close(); });
 }
 
 // ---- Smooth scrolling for in-page anchors ----
