@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#6366f1">
-    <title>Определить процент жира по фото онлайн — оценка фигуры | FitnessAI</title>
-    <meta name="description" content="Определите ориентировочный процент жира в организме по фото онлайн для мужчин и женщин: ИИ оценка фигуры, осанки, Body Score и прогноз формы на 90 дней в Telegram.">
+    <title>Процент жира в организме: калькулятор и оценка по фото | FitnessAI</title>
+    <meta name="description" content="Рассчитайте процент жира онлайн (метод U.S. Navy) или оцените фигуру и осанку по фото в @BodyMetrics_bot. Нормы для мужчин и женщин и прогноз формы на 90 дней.">
     <meta name="author" content="FitnessAI">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://fitness-ai.ru/body-analysis-telegram.html">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Определить процент жира по фото онлайн — ИИ оценка фигуры в Telegram">
-    <meta property="og:description" content="Оценка процента жира по фото у мужчин и женщин, разбор осанки, пропорций и Body Score за 30 секунд с автоподстройкой плана тренировок.">
+    <meta property="og:title" content="Процент жира в организме: онлайн-калькулятор и ИИ-оценка по фото">
+    <meta property="og:description" content="Калькулятор % жира по обхватам (U.S. Navy), таблица норм для мужчин и женщин, оценка фигуры и осанки в @BodyMetrics_bot.">
     <meta property="og:image" content="https://fitness-ai.ru/assets/images/ecosystem-showcase.png">
     <meta property="og:url" content="https://fitness-ai.ru/body-analysis-telegram.html">
     <meta property="og:type" content="article">
@@ -41,6 +41,7 @@
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
     <script src="assets/js/consent.js" defer></script>
+    <script src="assets/js/calculators.js" defer></script>
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -49,11 +50,11 @@
         "@graph": [
             {
                 "@type": "Article",
-                "headline": "Определить процент жира по фото онлайн и оценка фигуры нейросетью в Telegram",
-                "description": "Как определить процент жира в организме по фото для мужчин и женщин через @BodyMetrics_bot и автоматически адаптировать программу тренировок в @FitnessPlusAI_Bot.",
+                "headline": "Процент жира в организме: онлайн-калькулятор и ИИ-оценка фигуры по фото",
+                "description": "Калькулятор процента жира по методу U.S. Navy, нормы для мужчин и женщин, разбор фигуры по фото в @BodyMetrics_bot и body-aware план в @FitnessPlusAI_Bot.",
                 "inLanguage": "ru-RU",
                 "datePublished": "2026-11-25",
-                "dateModified": "2026-12-21",
+                "dateModified": "2026-12-24",
                 "mainEntityOfPage": "https://fitness-ai.ru/body-analysis-telegram.html",
                 "image": "https://fitness-ai.ru/assets/images/ecosystem-showcase.png",
                 "author": { "@type": "Organization", "name": "FitnessAI" },
@@ -67,7 +68,7 @@
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://fitness-ai.ru/" },
-                    { "@type": "ListItem", "position": 2, "name": "Процент жира и оценка фигуры по фото", "item": "https://fitness-ai.ru/body-analysis-telegram.html" }
+                    { "@type": "ListItem", "position": 2, "name": "Процент жира и оценка фигуры", "item": "https://fitness-ai.ru/body-analysis-telegram.html" }
                 ]
             },
             {
@@ -109,12 +110,12 @@
     <!-- Header -->
     <header class="header">
         <nav class="nav container" aria-label="Основная навигация">
-            <a href="index.html" class="nav__brand">
+            <a href="/" class="nav__brand">
                 <img src="assets/images/logo.svg" alt="Логотип FitnessAI Bot" class="nav__logo" width="34" height="34">
                 <span class="nav__title">FitnessAI Bot</span>
             </a>
             <div class="nav__legal-actions">
-                <a href="index.html" class="btn btn--ghost btn--sm">← На главную</a>
+                <a href="/" class="btn btn--ghost btn--sm">← На главную</a>
                 <a href="https://t.me/BodyMetrics_bot?start=from_fitai_body" class="btn btn--primary btn--sm" target="_blank" rel="noopener">
                     <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16l-1.61 7.59c-.12.54-.44.68-.9.42l-2.49-1.84-1.2 1.16c-.13.13-.24.24-.49.24l.18-2.56 4.63-4.18c.2-.18-.04-.28-.31-.1l-5.72 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.63-3.71c.45-.17.84.1.7.8z"/>
@@ -129,20 +130,134 @@
         <div class="container">
             <article class="legal-content">
                 <nav class="breadcrumbs" aria-label="Хлебные крошки">
-                    <a href="index.html">Главная</a>
+                    <a href="/">Главная</a>
                     <span class="breadcrumbs__sep">/</span>
-                    <span>Процент жира и оценка фигуры по фото</span>
+                    <span>Процент жира и оценка фигуры</span>
                 </nav>
 
-                <span class="article-eyebrow">Процент жира по фото · FitnessAI × BodyMetrics</span>
-                <h1>Определить процент жира по фото онлайн и получить оценку фигуры ИИ в Telegram</h1>
+                <span class="article-eyebrow">Калькулятор % жира · FitnessAI × BodyMetrics</span>
+                <h1>Процент жира в организме: онлайн-калькулятор и ИИ-оценка фигуры по фото</h1>
                 <div class="last-updated">
-                    <strong>Обновлено:</strong> 21 декабря 2026 года · Время чтения: ~5 мин
+                    <strong>Обновлено:</strong> 24 декабря 2026 года · Бесплатный расчёт без регистрации
                 </div>
 
                 <p class="article-lead">
-                    Оценить процент жира в организме по фото у мужчин и женщин, увидеть реальную осанку, пропорции и слабые зоны — и сразу превратить эти данные в персональную программу тренировок. Именно для этого мы соединили <span class="bot-name" data-bot="@BodyMetrics_bot" title="Нажмите, чтобы скопировать">@BodyMetrics_bot</span> и <span class="bot-name" data-bot="@FitnessPlusAI_Bot" title="Нажмите, чтобы скопировать">@FitnessPlusAI_Bot</span> в единую фитнес-экосистему.
+                    Цифра на весах не показывает, сколько в теле мышц, а сколько жира. Ниже вы можете за 10 секунд рассчитать свой ориентировочный процент жира в организме по проверенной формуле U.S. Navy, свериться с таблицей норм для мужчин и женщин — или сделать визуальную оценку фигуры, осанки и пропорций по фото в <span class="bot-name" data-bot="@BodyMetrics_bot" title="Нажмите, чтобы скопировать">@BodyMetrics_bot</span> с прямой передачей данных в <span class="bot-name" data-bot="@FitnessPlusAI_Bot" title="Нажмите, чтобы скопировать">@FitnessPlusAI_Bot</span>.
                 </p>
+
+                <!-- Interactive Body Fat Calculator -->
+                <section class="calc-card" data-calc="bodyfat" aria-label="Калькулятор процента жира в организме">
+                    <div class="calc-card__head">
+                        <h2>Рассчитать процент жира (метод U.S. Navy)</h2>
+                        <p>Измерьте обхваты мягкой лентой утром натощак — талию на уровне пупка, шею под кадыком, бёдра в самой широкой точке.</p>
+                    </div>
+                    <form class="calc-form" novalidate>
+                        <div class="calc-grid calc-grid--3">
+                            <div class="calc-field calc-field--full">
+                                <span class="calc-field__label">Пол</span>
+                                <div class="calc-segmented">
+                                    <label><input type="radio" name="bf_sex" value="male" checked><span>Мужской</span></label>
+                                    <label><input type="radio" name="bf_sex" value="female"><span>Женский</span></label>
+                                </div>
+                            </div>
+                            <div class="calc-field">
+                                <label for="bf-height">Рост, см</label>
+                                <input id="bf-height" name="bf_height" type="number" inputmode="decimal" min="120" max="230" value="178" required>
+                            </div>
+                            <div class="calc-field">
+                                <label for="bf-waist">Талия, см</label>
+                                <input id="bf-waist" name="bf_waist" type="number" inputmode="decimal" step="0.5" min="45" max="200" value="84" required>
+                            </div>
+                            <div class="calc-field">
+                                <label for="bf-neck">Шея, см</label>
+                                <input id="bf-neck" name="bf_neck" type="number" inputmode="decimal" step="0.5" min="20" max="70" value="39" required>
+                            </div>
+                            <div class="calc-field" data-hip-field hidden>
+                                <label for="bf-hip">Бёдра, см</label>
+                                <input id="bf-hip" name="bf_hip" type="number" inputmode="decimal" step="0.5" min="60" max="200" value="96">
+                            </div>
+                            <div class="calc-field">
+                                <label for="bf-weight">Вес, кг (опционально)</label>
+                                <input id="bf-weight" name="bf_weight" type="number" inputmode="decimal" step="0.5" min="35" max="250" value="80">
+                            </div>
+                        </div>
+
+                        <div class="calc-error" data-calc-error hidden role="alert"></div>
+
+                        <div class="calc-result" data-calc-result aria-live="polite">
+                            <div class="calc-kpi-grid">
+                                <div class="calc-kpi calc-kpi--primary">
+                                    <div class="calc-kpi__label">Оценка % жира</div>
+                                    <div class="calc-kpi__value" data-out="bf-pct">—</div>
+                                    <div class="calc-kpi__sub" data-out="bf-cat">—</div>
+                                </div>
+                                <div class="calc-kpi">
+                                    <div class="calc-kpi__label">Жировая масса</div>
+                                    <div class="calc-kpi__value" data-out="bf-fat-mass">—</div>
+                                    <div class="calc-kpi__sub">Ориентир в кг</div>
+                                </div>
+                                <div class="calc-kpi">
+                                    <div class="calc-kpi__label">Сухая масса</div>
+                                    <div class="calc-kpi__value" data-out="bf-lean-mass">—</div>
+                                    <div class="calc-kpi__sub">Мышцы, кости, вода</div>
+                                </div>
+                            </div>
+                            <p class="calc-note" data-out="bf-note"></p>
+                            <div class="calc-actions">
+                                <a href="https://t.me/BodyMetrics_bot?start=from_fitai_body" class="btn btn--primary" target="_blank" rel="noopener">Проверить точнее по фото в @BodyMetrics_bot</a>
+                                <button type="button" class="btn btn--ghost" data-calc-copy>Скопировать результат</button>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+
+                <h2>Нормы процента жира в организме у мужчин и женщин</h2>
+                <div class="cookie-table-wrap">
+                    <table class="cookie-table">
+                        <thead>
+                            <tr>
+                                <th>Категория</th>
+                                <th>Мужчины</th>
+                                <th>Женщины</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Соревновательный минимум</strong></td>
+                                <td>2–5%</td>
+                                <td>10–13%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Атлетическая форма</strong></td>
+                                <td>6–13%</td>
+                                <td>14–20%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Фитнес / хорошая форма</strong></td>
+                                <td>14–17%</td>
+                                <td>21–24%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Здоровая норма</strong></td>
+                                <td>18–24%</td>
+                                <td>25–31%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Повышенный / высокий</strong></td>
+                                <td>25%+</td>
+                                <td>32%+</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <figure class="article-figure">
+                    <picture>
+                        <source srcset="assets/images/ecosystem-showcase.webp" type="image/webp">
+                        <img src="assets/images/ecosystem-showcase.png" alt="Оценка процента жира и осанки по фото в BodyMetrics и синхронизация с FitnessAI" width="1376" height="768" loading="lazy">
+                    </picture>
+                    <figcaption>Фото или видео 360° в @BodyMetrics_bot дополняют замеры оценкой осанки, пропорций и слабых зон — данные сразу доступны в @FitnessPlusAI_Bot.</figcaption>
+                </figure>
 
                 <div class="article-toc">
                     <div class="article-toc__title">Содержание материала</div>
@@ -163,13 +278,13 @@
                     <li><strong>Отправка фото или видео 360° в @BodyMetrics_bot:</strong> загрузите 1–2 снимка в полный рост (в хорошем освещении, без мешковатой одежды) или короткий видео-оборот до 20 секунд.</li>
                     <li><strong>Учёт вашего фитнес-контекста:</strong> если вы уже заполнены в FitnessAI, BodyMetrics автоматически видит вашу цель, уровень, антропометрию, недавние тренировки и ограничения по здоровью — чтобы анализ не советовал упражнения, от которых болит спина или колени.</li>
                     <li><strong>Готовый отчёт:</strong> нейросеть оценивает ориентировочный процент жира, осанку, симметрию пропорций, тип телосложения (соматотип), сильные и слабые зоны и даёт рекомендации.</li>
-                    <li><strong>Переход в FitnessAI в один тап:</strong> прямо из отчёта есть кнопка перехода в `@FitnessPlusAI_Bot`, а также автоматическое уведомление в течение 60 секунд с предложением обновить план.</li>
+                    <li><strong>Переход в FitnessAI в один тап:</strong> прямо из отчёта есть кнопка перехода в <code>@FitnessPlusAI_Bot</code>, а также автоматическое уведомление в течение 60 секунд с предложением обновить план.</li>
                 </ol>
 
                 <div class="article-callout">
                     <div class="article-callout__title">А если отправить фото тела напрямую в @FitnessPlusAI_Bot?</div>
                     <p>
-                        В FitnessAI анализ фото через ИИ-консультанта заточен под <strong>еду</strong> (калории и БЖУ) и <strong>технику упражнений</strong>. Если вы пришлёте туда фото фигуры, бот бережно направит вас в `@BodyMetrics_bot`, где сохраняется вся история изменений тела.
+                        В FitnessAI анализ фото через ИИ-консультанта заточен под <strong>еду</strong> (калории и БЖУ) и <strong>технику упражнений</strong>. Если вы пришлёте туда фото фигуры, бот бережно направит вас в <code>@BodyMetrics_bot</code>, где сохраняется вся история изменений тела.
                     </p>
                 </div>
 
@@ -178,7 +293,7 @@
                     Обычная программа тренировок знает только рост, вес и возраст. Но два человека с ростом 178 см и весом 78 кг могут выглядеть совершенно по-разному: у одного больше мышечной массы и ровная спина, у другого — сутулость и избыток жира в области живота.
                 </p>
                 <p>
-                    После анализа в `@BodyMetrics_bot` данные попадают в общий слой экосистемы:
+                    После анализа в <code>@BodyMetrics_bot</code> данные попадают в общий слой экосистемы:
                 </p>
                 <ul>
                     <li><strong>Учёт % жира, осанки и слабых зон:</strong> при генерации плана в FitnessAI нейросеть получает блок body-context и адаптирует акценты на мышечные группы, осанку и восстановление.</li>
@@ -188,7 +303,7 @@
 
                 <h2 id="body-score">3. Body Score и система рангов</h2>
                 <p>
-                    Чтобы прогресс ощущался наглядно, в экосистеме считается единый индекс <strong>Body Score</strong> от 0 до 100. Он пересчитывается каждую неделю и сразу после нового анализа тела в `@BodyMetrics_bot`:
+                    Чтобы прогресс ощущался наглядно, в экосистеме считается единый индекс <strong>Body Score</strong> от 0 до 100. Он пересчитывается каждую неделю и сразу после нового анализа тела в <code>@BodyMetrics_bot</code>:
                 </p>
                 <div class="cookie-table-wrap">
                     <table class="cookie-table">
@@ -229,7 +344,7 @@
 
                 <h2 id="progress-90d">4. Визуальный прогресс и прогноз фигуры на 90 дней</h2>
                 <p>
-                    В профиле `@FitnessPlusAI_Bot` доступны два аналитических инструмента на базе данных BodyMetrics:
+                    В профиле <code>@FitnessPlusAI_Bot</code> доступны два аналитических инструмента на базе данных BodyMetrics:
                 </p>
                 <div class="article-grid-2">
                     <div class="article-mini-card">
@@ -266,8 +381,16 @@
                 <div class="article-related">
                     <h2>Читайте также</h2>
                     <div class="article-related__list">
+                        <a href="calorie-calculator.html" class="article-related__item">
+                            <strong>Калькулятор калорий и КБЖУ онлайн</strong>
+                            <span>Подберите безопасный дефицит или профицит с учётом вашего состава тела.</span>
+                        </a>
+                        <a href="weight-loss-workout-plan.html" class="article-related__item">
+                            <strong>Программа тренировок для похудения</strong>
+                            <span>3 силовые + NEAT для снижения процента жира без потери мышц.</span>
+                        </a>
                         <a href="ai-workout-plan.html" class="article-related__item">
-                            <strong>Составить программу тренировок онлайн</strong>
+                            <strong>Составить программу тренировок с ИИ</strong>
                             <span>Как программа учитывает инвентарь, травмы, рабочие веса и анализ тела.</span>
                         </a>
                         <a href="calories-by-photo.html" class="article-related__item">
@@ -296,18 +419,20 @@
                 <div class="footer__links">
                     <div class="footer__column">
                         <h3 class="footer__title">Материалы</h3>
-                        <a href="ai-workout-plan.html" class="footer__link">Программа тренировок онлайн</a>
+                        <a href="calorie-calculator.html" class="footer__link">Калькулятор калорий и КБЖУ</a>
                         <a href="calories-by-photo.html" class="footer__link">Калории по фото</a>
-                        <a href="weight-loss-bot.html" class="footer__link">План и дневник питания</a>
+                        <a href="food-diary.html" class="footer__link">Дневник питания</a>
+                        <a href="weight-loss-bot.html" class="footer__link">План питания для похудения</a>
+                        <a href="gym-workout-plan.html" class="footer__link">Тренировки в зале</a>
+                        <a href="home-workout-plan.html" class="footer__link">Тренировки дома</a>
                         <a href="workout-diary.html" class="footer__link">Дневник тренировок</a>
-                        <a href="body-analysis-telegram.html" class="footer__link">Процент жира по фото</a>
-                        <a href="subscription-and-payment.html" class="footer__link">Тарифы и оплата</a>
-                        <a href="fitness-bot-guide.html" class="footer__link">Что такое фитнес-бот</a>
+                        <span class="footer__link footer__link--current" aria-current="page">Процент жира и фото</span>
                     </div>
                     <div class="footer__column">
                         <h3 class="footer__title">Продукт и поддержка</h3>
-                        <a href="index.html#features" class="footer__link">Возможности</a>
-                        <a href="index.html#pricing" class="footer__link">Тарифы</a>
+                        <a href="/#features" class="footer__link">Возможности</a>
+                        <a href="/#pricing" class="footer__link">Тарифы</a>
+                        <a href="subscription-and-payment.html" class="footer__link">Оплата и подписка</a>
                         <a href="https://t.me/FitnessPlusAI_support_bot" class="footer__link" target="_blank" rel="noopener">Техподдержка</a>
                         <a href="mailto:support@fitness-ai.ru" class="footer__link">Email</a>
                     </div>

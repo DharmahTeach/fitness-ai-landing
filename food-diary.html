@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6366f1">
+    <title>Дневник питания для похудения онлайн бесплатно — КБЖУ | FitnessAI</title>
+    <meta name="description" content="Бесплатный дневник питания для похудения и набора массы прямо в Telegram: пример заполненного дня с КБЖУ, запись текстом или по фото еды и сводка за 7 дней.">
+    <meta name="author" content="FitnessAI">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://fitness-ai.ru/food-diary.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Дневник питания для похудения онлайн бесплатно — FitnessAI">
+    <meta property="og:description" content="Ведите дневник питания без громоздких приложений: записывайте еду сообщением или по фото блюда, контролируйте калории и БЖУ прямо в Telegram.">
+    <meta property="og:image" content="https://fitness-ai.ru/assets/images/nutrition-scanner.png">
+    <meta property="og:url" content="https://fitness-ai.ru/food-diary.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="FitnessAI Bot">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Дневник питания для похудения бесплатно — FitnessAI Bot">
+    <meta name="twitter:description" content="Удобный дневник питания в Telegram: запись текстом, команда /meal и подсчёт калорий по фото.">
+    <meta name="twitter:image" content="https://fitness-ai.ru/assets/images/nutrition-scanner.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/consent.js" defer></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Article",
+                "headline": "Дневник питания для похудения и контроля калорий: как вести бесплатно в Telegram",
+                "description": "Подробное руководство по ведению дневника питания для похудения и набора массы: пример дня с КБЖУ, сравнение приложений и бесплатный учёт в @FitnessPlusAI_Bot.",
+                "inLanguage": "ru-RU",
+                "datePublished": "2026-12-24",
+                "dateModified": "2026-12-24",
+                "mainEntityOfPage": "https://fitness-ai.ru/food-diary.html",
+                "image": "https://fitness-ai.ru/assets/images/nutrition-scanner.png",
+                "author": { "@type": "Organization", "name": "FitnessAI" },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "FitnessAI",
+                    "logo": { "@type": "ImageObject", "url": "https://fitness-ai.ru/assets/images/logo.svg" }
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://fitness-ai.ru/" },
+                    { "@type": "ListItem", "position": 2, "name": "Дневник питания", "item": "https://fitness-ai.ru/food-diary.html" }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Можно ли вести дневник питания бесплатно?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Да. В @FitnessPlusAI_Bot фиксация приёмов пищи через кнопку меню или команду /meal бесплатна без ограничения количества записей, а текстовые записи в чате не тратят дневной лимит диалога благодаря Smart Quota. В Premium добавляется подсчёт калорий и БЖУ, сводка за 7 дней и рекомендации под цель."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Нужно ли взвешивать каждый грамм еды?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Первые 5–7 дней полезно взвесить привычные порции (крупу, мясо, масло, сыр), чтобы натренировать глазомер. После этого достаточно ориентировочных порций или фотографии тарелки — важнее регулярность записей и учёт калорийных мелочей (масло, соусы, орехи, напитки)."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Сколько времени занимает ведение дневника в Telegram?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Около 10–15 секунд на приём пищи: достаточно написать короткое сообщение вроде «обед: гречка 180 г и курица 150 г» или отправить фото блюда без поиска позиций в длинных базах."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a href="#article-main" class="skip-link">Перейти к материалу</a>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container" aria-label="Основная навигация">
+            <a href="/" class="nav__brand">
+                <img src="assets/images/logo.svg" alt="Логотип FitnessAI Bot" class="nav__logo" width="34" height="34">
+                <span class="nav__title">FitnessAI Bot</span>
+            </a>
+            <div class="nav__legal-actions">
+                <a href="/" class="btn btn--ghost btn--sm">← На главную</a>
+                <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_fooddiary" class="btn btn--primary btn--sm" target="_blank" rel="noopener">
+                    <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16l-1.61 7.59c-.12.54-.44.68-.9.42l-2.49-1.84-1.2 1.16c-.13.13-.24.24-.49.24l.18-2.56 4.63-4.18c.2-.18-.04-.28-.31-.1l-5.72 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.63-3.71c.45-.17.84.1.7.8z"/>
+                    </svg>
+                    Открыть дневник
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="article-main" class="legal-page">
+        <div class="container">
+            <article class="legal-content">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <a href="/">Главная</a>
+                    <span class="breadcrumbs__sep">/</span>
+                    <span>Дневник питания</span>
+                </nav>
+
+                <span class="article-eyebrow">Дневник питания · Контроль КБЖУ</span>
+                <h1>Дневник питания для похудения и контроля калорий: как вести бесплатно в Telegram</h1>
+                <div class="last-updated">
+                    <strong>Обновлено:</strong> 24 декабря 2026 года · Время чтения: ~5 мин
+                </div>
+
+                <p class="article-lead">
+                    Ведение дневника питания — один из самых надёжных способов похудеть или набрать мышцы без жёстких запретов. Проблема в том, что большинство бросает учёт через 4 дня из-за ручного поиска каждого продукта в тяжёлых приложениях. В <span class="bot-name" data-bot="@FitnessPlusAI_Bot" title="Нажмите, чтобы скопировать">@FitnessPlusAI_Bot</span> дневник питания работает прямо в Telegram: записывайте еду обычным сообщением или по фото блюда за 10 секунд.
+                </p>
+
+                <div class="article-toc">
+                    <div class="article-toc__title">Содержание руководства</div>
+                    <ol>
+                        <li><a href="#why-food-diary">Зачем вести дневник питания и почему люди его бросают</a></li>
+                        <li><a href="#sample-day">Пример заполненного дня с граммами и КБЖУ</a></li>
+                        <li><a href="#three-ways">3 способа вести дневник питания в @FitnessPlusAI_Bot</a></li>
+                        <li><a href="#comparison">Telegram-дневник vs FatSecret/Yazio vs заметки</a></li>
+                        <li><a href="#free-vs-premium">Бесплатный режим и Premium (сводка за 7 дней)</a></li>
+                        <li><a href="#faq-food-diary">Частые вопросы о дневнике питания</a></li>
+                    </ol>
+                </div>
+
+                <h2 id="why-food-diary">1. Зачем вести дневник питания и почему люди его бросают</h2>
+                <p>
+                    По исследованиям привычек питания, люди в среднем недооценивают свой реальный рацион на 20–35%. Ложка растительного масла при жарке (+120 ккал), латте с сиропом (+220 ккал), горсть орехов на перекус (+180 ккал) и два кусочка сыра вечером легко «съедают» весь запланированный дефицит калорий.
+                </p>
+                <p>
+                    Дневник питания решает три практические задачи: показывает реальную калорийность дня, подсвечивает нехватку белка (из-за чего появляется постоянный голод) и помогает связать питание с самочувствием и весом. При этом до 80% новичков забрасывают учёт через несколько дней не из-за отсутствия силы воли, а из-за трения: открыть отдельное приложение, пережить рекламу, выбрать из 40 вариантов «куриной грудки» и отдельно взбить каждый ингредиент.
+                </p>
+
+                <div class="article-callout article-callout--green">
+                    <div class="article-callout__title">Сначала рассчитайте свой ориентир</div>
+                    <p>
+                        Прежде чем заполнять дневник, узнайте свою суточную норму в бесплатном <a href="calorie-calculator.html">калькуляторе калорий и КБЖУ</a> — тогда записи сразу будут работать на конкретную цифру.
+                    </p>
+                </div>
+
+                <h2 id="sample-day">2. Пример заполненного дня с граммами и КБЖУ</h2>
+                <p>
+                    Чтобы было понятнее, как выглядит реальная запись для комфортного похудения (~1 750 ккал, акцент на белок и клетчатку), разберём один обычный день без экзотических продуктов:
+                </p>
+                <div class="cookie-table-wrap">
+                    <table class="cookie-table">
+                        <thead>
+                            <tr>
+                                <th>Приём пищи</th>
+                                <th>Что записано в дневник</th>
+                                <th>Ккал</th>
+                                <th>Б / Ж / У (г)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Завтрак</strong> (08:30)</td>
+                                <td>Овсянка 60 г (сухой), 2 яйца варёных, яблоко 150 г, кофе без сахара</td>
+                                <td>435</td>
+                                <td>22 / 14 / 55</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Обед</strong> (13:30)</td>
+                                <td>Куриное филе 160 г, гречка 180 г (готовая), салат 200 г + 1 ч. л. оливкового масла</td>
+                                <td>515</td>
+                                <td>43 / 12 / 56</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Перекус</strong> (16:30)</td>
+                                <td>Творог 5% 180 г, банан небольшой 100 г</td>
+                                <td>305</td>
+                                <td>30 / 9 / 26</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ужин</strong> (19:30)</td>
+                                <td>Треска запечённая 180 г, брокколи/овощи 250 г, картофель 150 г + соус йогуртовый</td>
+                                <td>425</td>
+                                <td>39 / 8 / 48</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Итого за день</strong></td>
+                                <td>Вода 1,8–2 л (по жажде), без скрытых напитков с сахаром</td>
+                                <td><strong>1 680</strong></td>
+                                <td><strong>134 / 43 / 185</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    Обратите внимание на главную деталь: не нужно записывать «идеально сбалансированный день». Честно внесите и бургер в кафе, и кусок пирога — именно это позволяет видеть среднюю калорийность за 7 дней и не корить себя за один плотный ужин.
+                </p>
+
+                <figure class="article-figure">
+                    <picture>
+                        <source srcset="assets/images/nutrition-scanner.webp" type="image/webp">
+                        <img src="assets/images/nutrition-scanner.png" alt="Ведение дневника питания по фото еды в Telegram-боте FitnessAI" width="1200" height="896" loading="lazy">
+                    </picture>
+                    <figcaption>Фотография блюда в @FitnessPlusAI_Bot превращается в структурированную запись дневника с ориентирами по калориям, белкам, жирам и углеводам.</figcaption>
+                </figure>
+
+                <h2 id="three-ways">3. 3 способа вести дневник питания в @FitnessPlusAI_Bot</h2>
+                <div class="article-grid-2">
+                    <div class="article-mini-card">
+                        <h3>1. По фото еды</h3>
+                        <p>Прикрепите снимок тарелки прямо в чат (можно с подписью вроде «жарил на масле»). Бот оценит состав и КБЖУ и после подтверждения «да / запиши» добавит блюдо в дневник. Подробнее — в гайде <a href="calories-by-photo.html">калории по фото</a>.</p>
+                    </div>
+                    <div class="article-mini-card">
+                        <h3>2. Свободным текстом в чате</h3>
+                        <p>Напишите обычной фразой: «на завтрак 2 сырника, ложка сметаны и капучино». ИИ-консультант зафиксирует приём пищи, а благодаря механизму Smart Quota не спишет дневной лимит диалога.</p>
+                    </div>
+                </div>
+                <p>
+                    <strong>3. Через кнопку меню или команду <code>/meal</code>:</strong> выберите дату (Сегодня / Вчера), тип приёма пищи (Завтрак, Обед, Ужин, Перекус) и впишите продукты — история сохраняется в разделе <strong>Профиль → Дневник питания</strong>. Бот помнит записи за последние 7 дней и опирается на них, когда советует, что съесть на ужин.
+                </p>
+
+                <h2 id="comparison">4. Telegram-дневник vs FatSecret/Yazio vs заметки</h2>
+                <div class="cookie-table-wrap">
+                    <table class="cookie-table">
+                        <thead>
+                            <tr>
+                                <th>Критерий</th>
+                                <th>Заметки / таблица</th>
+                                <th>Приложения (FatSecret, Yazio и др.)</th>
+                                <th>FitnessAI в Telegram</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Время на 1 запись</strong></td>
+                                <td>Быстро, но КБЖУ считаете сами</td>
+                                <td>40–90 сек на поиск в базе</td>
+                                <td>10–15 сек текстом или по фото</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Установка отдельного приложения</strong></td>
+                                <td>Нет</td>
+                                <td>Да (часто с VPN/подписками в сторах)</td>
+                                <td>Нет — работает внутри Telegram</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Советы по рациону и заменам</strong></td>
+                                <td>Нет</td>
+                                <td>Обычно только сухие графики</td>
+                                <td>ИИ-тренер видит историю за 7 дней</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Связка с тренировками</strong></td>
+                                <td>Нет</td>
+                                <td>Отдельно от плана зала/дома</td>
+                                <td>Единый чат с <a href="workout-diary.html">дневником тренировок</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Оплата в России</strong></td>
+                                <td>Бесплатно</td>
+                                <td>Ограничена на зарубежных картах</td>
+                                <td>СБП / карта РФ на pay.brivax.ru или Stars</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 id="free-vs-premium">5. Бесплатный режим и Premium (сводка за 7 дней)</h2>
+                <ul>
+                    <li><strong>Бесплатный тариф (0 ₽ навсегда):</strong> запись приёмов пищи через <code>/meal</code> и чат без ограничения количества, плюс базовый <a href="weight-loss-bot.html">план питания на 7 дней</a> (1 раз в неделю) и диалог с ИИ-консультантом в пределах дневного лимита (8 сообщений в первые сутки, далее 3/день; фиксация еды текстом не тратит лимит).</li>
+                    <li><strong>Premium (от 100 ₽ за 3 пробных дня):</strong> расчёт калорий и БЖУ в дневнике питания, сводка за 7 дней (средняя калорийность, средний белок, рекомендации под цель), безлимитный анализ фото еды, планы питания и тренировок на 30 дней, авто-обновление программы и экспорт в PDF. Все платежи разовые, без автосписания — подробнее в разделе <a href="subscription-and-payment.html">тарифов и оплаты</a>.</li>
+                </ul>
+
+                <h2 id="faq-food-diary">6. Частые вопросы о дневнике питания</h2>
+                <div class="article-faq">
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Можно ли вести дневник питания бесплатно?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Да. Запись приёмов пищи через кнопку меню или команду /meal бесплатна без лимитов, а фиксация еды текстом в чате не расходует дневной лимит диалога с ИИ. Подсчёт калорий/БЖУ и сводка за 7 дней открываются в Premium.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Нужно ли взвешивать каждый грамм еды?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Первую неделю полезно взвешивать привычные порции, чтобы откалибровать глазомер. Дальше можно ориентироваться на фото и простые меры (ложки, ладонь, кусок), обязательно фиксируя калорийное масло, соусы и сладкие напитки.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Подойдёт ли дневник питания для набора массы, а не только похудения?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Да. Укажите цель «Набор мышечной массы» в профиле — бот будет отслеживать профицит и достаточное количество белка под вашу программу тренировок.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-cta-box">
+                    <h3>Запишите свой следующий приём пищи за 10 секунд</h3>
+                    <p>Откройте @FitnessPlusAI_Bot в Telegram и ведите дневник питания там, где вы и так общаетесь каждый день — без рекламы и тяжёлых баз продуктов.</p>
+                    <div class="article-cta-box__actions">
+                        <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_fooddiary" class="btn btn--white" target="_blank" rel="noopener">Открыть дневник питания</a>
+                        <a href="calorie-calculator.html" class="btn btn--outline-white">Рассчитать норму КБЖУ</a>
+                    </div>
+                </div>
+
+                <div class="article-related">
+                    <h2>Читайте также</h2>
+                    <div class="article-related__list">
+                        <a href="calorie-calculator.html" class="article-related__item">
+                            <strong>Калькулятор калорий и КБЖУ онлайн</strong>
+                            <span>Точный расчёт суточной нормы под похудение, поддержание и набор массы.</span>
+                        </a>
+                        <a href="calories-by-photo.html" class="article-related__item">
+                            <strong>Подсчёт калорий по фото еды</strong>
+                            <span>Как нейросеть распознаёт блюда на тарелке и оценивает порцию за 10 секунд.</span>
+                        </a>
+                        <a href="weight-loss-bot.html" class="article-related__item">
+                            <strong>План питания для похудения на неделю</strong>
+                            <span>Готовое меню для женщин и мужчин на каждый день без голодовок.</span>
+                        </a>
+                        <a href="workout-diary.html" class="article-related__item">
+                            <strong>Дневник тренировок в Telegram</strong>
+                            <span>Фиксируйте подходы и рабочие веса в том же чате, что и питание.</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <img src="assets/images/logo.svg" alt="Логотип FitnessAI Bot" width="32" height="32">
+                        <span>FitnessAI Bot</span>
+                    </div>
+                    <p class="footer__description">
+                        Онлайн тренер по фитнесу с ИИ в Telegram: программа тренировок, калькулятор и дневник КБЖУ, калории по фото.
+                    </p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h3 class="footer__title">Материалы</h3>
+                        <a href="calorie-calculator.html" class="footer__link">Калькулятор калорий и КБЖУ</a>
+                        <a href="calories-by-photo.html" class="footer__link">Калории по фото</a>
+                        <span class="footer__link footer__link--current" aria-current="page">Дневник питания</span>
+                        <a href="weight-loss-bot.html" class="footer__link">План питания для похудения</a>
+                        <a href="gym-workout-plan.html" class="footer__link">Тренировки в зале</a>
+                        <a href="home-workout-plan.html" class="footer__link">Тренировки дома</a>
+                        <a href="workout-diary.html" class="footer__link">Дневник тренировок</a>
+                        <a href="body-analysis-telegram.html" class="footer__link">Процент жира и фото</a>
+                    </div>
+                    <div class="footer__column">
+                        <h3 class="footer__title">Продукт и поддержка</h3>
+                        <a href="/#features" class="footer__link">Возможности</a>
+                        <a href="/#pricing" class="footer__link">Тарифы</a>
+                        <a href="subscription-and-payment.html" class="footer__link">Оплата и подписка</a>
+                        <a href="https://t.me/FitnessPlusAI_support_bot" class="footer__link" target="_blank" rel="noopener">Техподдержка</a>
+                        <a href="mailto:support@fitness-ai.ru" class="footer__link">Email</a>
+                    </div>
+                    <div class="footer__column">
+                        <h3 class="footer__title">Правовая информация</h3>
+                        <a href="privacy.html" class="footer__link">Политика конфиденциальности</a>
+                        <a href="terms.html" class="footer__link">Условия использования</a>
+                        <a href="cookies.html" class="footer__link">Политика cookies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2026 FitnessAI Bot. Все права защищены.</p>
+                <div class="footer__social">
+                    <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_fooddiary" class="footer__social-link" target="_blank" rel="noopener" aria-label="Telegram FitnessAI Bot">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16l-1.61 7.59c-.12.54-.44.68-.9.42l-2.49-1.84-1.2 1.16c-.13.13-.24.24-.49.24l.18-2.56 4.63-4.18c.2-.18-.04-.28-.31-.1l-5.72 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.63-3.71c.45-.17.84.1.7.8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

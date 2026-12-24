@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6366f1">
+    <title>Калькулятор калорий и КБЖУ онлайн для похудения и набора | FitnessAI</title>
+    <meta name="description" content="Бесплатный онлайн калькулятор калорий и КБЖУ по формуле Миффлина–Сан Жеора: норма калорий для похудения, поддержания и набора массы с расчётом белков, жиров и углеводов.">
+    <meta name="author" content="FitnessAI">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://fitness-ai.ru/calorie-calculator.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Калькулятор калорий и КБЖУ онлайн — точный расчёт нормы">
+    <meta property="og:description" content="Рассчитайте дневную норму калорий, белков, жиров и углеводов для похудения, поддержания или набора мышечной массы за 10 секунд.">
+    <meta property="og:image" content="https://fitness-ai.ru/assets/images/nutrition-scanner.png">
+    <meta property="og:url" content="https://fitness-ai.ru/calorie-calculator.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="FitnessAI Bot">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Калькулятор калорий и КБЖУ онлайн — FitnessAI Bot">
+    <meta name="twitter:description" content="Онлайн расчёт нормы калорий, BMR, TDEE и КБЖУ для похудения и набора массы.">
+    <meta name="twitter:image" content="https://fitness-ai.ru/assets/images/nutrition-scanner.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/consent.js" defer></script>
+    <script src="assets/js/calculators.js" defer></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebApplication",
+                "name": "Калькулятор калорий и КБЖУ онлайн — FitnessAI",
+                "url": "https://fitness-ai.ru/calorie-calculator.html",
+                "applicationCategory": "HealthApplication",
+                "operatingSystem": "Any",
+                "inLanguage": "ru-RU",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "RUB"
+                }
+            },
+            {
+                "@type": "Article",
+                "headline": "Калькулятор калорий и КБЖУ онлайн: точный расчёт нормы для похудения и набора массы",
+                "description": "Онлайн калькулятор калорий и КБЖУ по формуле Миффлина–Сан Жеора с рекомендациями по дефициту, белкам, жирам, углеводам и корректировке нормы.",
+                "inLanguage": "ru-RU",
+                "datePublished": "2026-12-24",
+                "dateModified": "2026-12-24",
+                "mainEntityOfPage": "https://fitness-ai.ru/calorie-calculator.html",
+                "image": "https://fitness-ai.ru/assets/images/nutrition-scanner.png",
+                "author": { "@type": "Organization", "name": "FitnessAI" },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "FitnessAI",
+                    "logo": { "@type": "ImageObject", "url": "https://fitness-ai.ru/assets/images/logo.svg" }
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://fitness-ai.ru/" },
+                    { "@type": "ListItem", "position": 2, "name": "Калькулятор калорий и КБЖУ", "item": "https://fitness-ai.ru/calorie-calculator.html" }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Какая формула используется в калькуляторе калорий?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "В расчёте используется формула Миффлина–Сан Жеора — современный стандарт диетологии для оценки базового обмена веществ (BMR). Затем BMR умножается на коэффициент физической активности (TDEE) и корректируется под выбранную цель: дефицит для похудения, ноль для поддержания или профицит для набора."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Какой дефицит калорий безопасен для похудения?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Оптимальным считается дефицит 10–20% от суточной нормы поддержания (TDEE). Это даёт стабильную потерю около 0,3–0,7 кг в неделю без потери мышечной массы и постоянных срывов. Калькулятор также удерживает безопасный минимум: не ниже 1 500 ккал для мужчин и 1 200 ккал для женщин."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Почему белок считается с поправкой при высоком весе?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "При ИМТ выше 30 расчёт белка на полную массу тела даёт завышенную цифру (например, 220–250 г в день). Поэтому калькулятор автоматически переходит на скорректированную массу тела — это ближе к реальной потребности организма и легче соблюдается в обычном рационе."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Как удобно соблюдать рассчитанную норму КБЖУ каждый день?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Самый простой способ — фиксировать приёмы пищи в Telegram-боте @FitnessPlusAI_Bot: можно писать текстом (записи не расходуют дневной лимит благодаря Smart Quota) или отправлять фото блюда, чтобы нейросеть сама оценила калории и БЖУ."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a href="#article-main" class="skip-link">Перейти к калькулятору</a>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container" aria-label="Основная навигация">
+            <a href="/" class="nav__brand">
+                <img src="assets/images/logo.svg" alt="Логотип FitnessAI Bot" class="nav__logo" width="34" height="34">
+                <span class="nav__title">FitnessAI Bot</span>
+            </a>
+            <div class="nav__legal-actions">
+                <a href="/" class="btn btn--ghost btn--sm">← На главную</a>
+                <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_calc" class="btn btn--primary btn--sm" target="_blank" rel="noopener">
+                    <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16l-1.61 7.59c-.12.54-.44.68-.9.42l-2.49-1.84-1.2 1.16c-.13.13-.24.24-.49.24l.18-2.56 4.63-4.18c.2-.18-.04-.28-.31-.1l-5.72 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.63-3.71c.45-.17.84.1.7.8z"/>
+                    </svg>
+                    Запустить бота
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="article-main" class="legal-page">
+        <div class="container">
+            <article class="legal-content">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <a href="/">Главная</a>
+                    <span class="breadcrumbs__sep">/</span>
+                    <span>Калькулятор калорий и КБЖУ</span>
+                </nav>
+
+                <span class="article-eyebrow">Онлайн-инструмент · КБЖУ</span>
+                <h1>Калькулятор калорий и КБЖУ онлайн: точный расчёт нормы для похудения и набора массы</h1>
+                <div class="last-updated">
+                    <strong>Обновлено:</strong> 24 декабря 2026 года · Бесплатный расчёт без регистрации
+                </div>
+
+                <p class="article-lead">
+                    Укажите пол, возраст, рост, вес и уровень активности — онлайн калькулятор калорий мгновенно рассчитает ваш базовый обмен веществ (BMR), суточную норму поддержания (TDEE) и оптимальные граммы белков, жиров и углеводов (КБЖУ) для похудения, поддержания формы или набора мышечной массы.
+                </p>
+
+                <!-- Interactive Calculator -->
+                <section class="calc-card" data-calc="calories" aria-label="Калькулятор калорий и КБЖУ">
+                    <div class="calc-card__head">
+                        <h2>Рассчитать норму калорий и КБЖУ</h2>
+                        <p>Пересчёт выполняется мгновенно при изменении любого параметра — по формуле Миффлина–Сан Жеора.</p>
+                    </div>
+                    <form class="calc-form" novalidate>
+                        <div class="calc-grid">
+                            <div class="calc-field calc-field--full">
+                                <span class="calc-field__label">Пол</span>
+                                <div class="calc-segmented">
+                                    <label><input type="radio" name="sex" value="male" checked><span>Мужской</span></label>
+                                    <label><input type="radio" name="sex" value="female"><span>Женский</span></label>
+                                </div>
+                            </div>
+                            <div class="calc-field">
+                                <label for="calc-age">Возраст, лет</label>
+                                <input id="calc-age" name="age" type="number" inputmode="numeric" min="14" max="90" value="30" required>
+                            </div>
+                            <div class="calc-field">
+                                <label for="calc-height">Рост, см</label>
+                                <input id="calc-height" name="height" type="number" inputmode="numeric" min="120" max="230" value="178" required>
+                            </div>
+                            <div class="calc-field">
+                                <label for="calc-weight">Вес, кг</label>
+                                <input id="calc-weight" name="weight" type="number" inputmode="decimal" step="0.5" min="35" max="250" value="80" required>
+                            </div>
+                            <div class="calc-field">
+                                <label for="calc-goal">Цель</label>
+                                <select id="calc-goal" name="goal">
+                                    <option value="loss" selected>Комфортное похудение (−15%)</option>
+                                    <option value="loss_mild">Мягкое похудение (−10%)</option>
+                                    <option value="loss_fast">Ускоренное похудение (−20%)</option>
+                                    <option value="maintain">Поддержание веса (0%)</option>
+                                    <option value="gain">Набор мышечной массы (+12%)</option>
+                                </select>
+                            </div>
+                            <div class="calc-field calc-field--full">
+                                <label for="calc-activity">Уровень активности</label>
+                                <select id="calc-activity" name="activity">
+                                    <option value="1.2">Минимальная — сидячая работа, нет тренировок (×1,2)</option>
+                                    <option value="1.375">Лёгкая — 1–3 тренировки в неделю или 6–8 тыс. шагов (×1,375)</option>
+                                    <option value="1.55" selected>Средняя — 3–5 тренировок в неделю (×1,55)</option>
+                                    <option value="1.725">Высокая — 6–7 тренировок или физический труд (×1,725)</option>
+                                    <option value="1.9">Очень высокая — спорт 2 раза в день, тяжёлая работа (×1,9)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="calc-error" data-calc-error hidden role="alert"></div>
+
+                        <div class="calc-result" data-calc-result aria-live="polite">
+                            <div class="calc-kpi-grid">
+                                <div class="calc-kpi calc-kpi--primary">
+                                    <div class="calc-kpi__label">Целевая норма</div>
+                                    <div class="calc-kpi__value" data-out="target">—</div>
+                                    <div class="calc-kpi__sub" data-out="pace">—</div>
+                                </div>
+                                <div class="calc-kpi">
+                                    <div class="calc-kpi__label">Поддержание (TDEE)</div>
+                                    <div class="calc-kpi__value" data-out="tdee">—</div>
+                                    <div class="calc-kpi__sub">Расход с учётом активности</div>
+                                </div>
+                                <div class="calc-kpi">
+                                    <div class="calc-kpi__label">Базовый обмен (BMR)</div>
+                                    <div class="calc-kpi__value" data-out="bmr">—</div>
+                                    <div class="calc-kpi__sub">Расход организма в покое</div>
+                                </div>
+                            </div>
+
+                            <div class="calc-macros">
+                                <div class="calc-macro">
+                                    <div class="calc-macro__name">Белки</div>
+                                    <div class="calc-macro__val" data-out="protein">—</div>
+                                    <div class="calc-macro__pct" data-out="protein-pct">—</div>
+                                </div>
+                                <div class="calc-macro calc-macro--fat">
+                                    <div class="calc-macro__name">Жиры</div>
+                                    <div class="calc-macro__val" data-out="fat">—</div>
+                                    <div class="calc-macro__pct" data-out="fat-pct">—</div>
+                                </div>
+                                <div class="calc-macro calc-macro--carb">
+                                    <div class="calc-macro__name">Углеводы</div>
+                                    <div class="calc-macro__val" data-out="carbs">—</div>
+                                    <div class="calc-macro__pct" data-out="carbs-pct">—</div>
+                                </div>
+                            </div>
+
+                            <p class="calc-note" data-out="note"></p>
+
+                            <div class="calc-actions">
+                                <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_calc" class="btn btn--primary" target="_blank" rel="noopener">Получить меню под эту норму в Telegram</a>
+                                <button type="button" class="btn btn--ghost" data-calc-copy>Скопировать расчёт</button>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+
+                <div class="article-toc">
+                    <div class="article-toc__title">Содержание руководства</div>
+                    <ol>
+                        <li><a href="#formula">Как работает формула Миффлина–Сан Жеора</a></li>
+                        <li><a href="#activity-table">Как правильно выбрать коэффициент активности</a></li>
+                        <li><a href="#macros-table">Оптимальное распределение БЖУ по целям</a></li>
+                        <li><a href="#adjust">Почему формула — это старт, и как скорректировать норму через 2 недели</a></li>
+                        <li><a href="#track-telegram">Как соблюдать КБЖУ без ручного поиска продуктов</a></li>
+                        <li><a href="#faq-calc">Частые вопросы о расчёте калорий</a></li>
+                    </ol>
+                </div>
+
+                <h2 id="formula">1. Как работает формула Миффлина–Сан Жеора</h2>
+                <p>
+                    Чтобы похудеть или набрать мышцы без вреда для здоровья, важно сначала узнать свой <strong>BMR</strong> (Basal Metabolic Rate) — количество энергии, которое организм тратит в полном покое на дыхание, работу сердца и терморегуляцию. В 1990 году формула Миффлина–Сан Жеора заменила устаревшую формулу Харриса–Бенедикта, потому что точнее отражает современный образ жизни:
+                </p>
+                <ul>
+                    <li><strong>Для мужчин:</strong> BMR = 10 × вес (кг) + 6,25 × рост (см) − 5 × возраст (лет) + 5</li>
+                    <li><strong>Для женщин:</strong> BMR = 10 × вес (кг) + 6,25 × рост (см) − 5 × возраст (лет) − 161</li>
+                </ul>
+                <p>
+                    Далее базовый обмен умножается на коэффициент физической активности, чтобы получить <strong>TDEE</strong> — реальный суточный расход калорий. Например, мужчина 30 лет с ростом 178 см и весом 80 кг имеет BMR около 1 758 ккал. При 3–5 тренировках в неделю (коэффициент 1,55) его норма поддержания составит ~2 725 ккал, а для комфортного похудения (−15%) — ~2 316 ккал в день.
+                </p>
+
+                <h2 id="activity-table">2. Как правильно выбрать коэффициент активности</h2>
+                <p>
+                    Самая частая ошибка при расчёте нормы калорий — переоценка бытовой активности. Если вы ходите в зал 3 раза в неделю по часу, но остальные 23 часа проводите за столом, честнее выбрать коэффициент <strong>1,375</strong>, а не 1,55.
+                </p>
+                <div class="cookie-table-wrap">
+                    <table class="cookie-table">
+                        <thead>
+                            <tr>
+                                <th>Коэффициент</th>
+                                <th>Реальный образ жизни</th>
+                                <th>Примерный объём шагов</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1,2</strong></td>
+                                <td>Офисная работа, передвижение на авто, без тренировок</td>
+                                <td>До 5 000 шагов/день</td>
+                            </tr>
+                            <tr>
+                                <td><strong>1,375</strong></td>
+                                <td>Сидячая работа + 1–3 лёгкие или умеренные тренировки в неделю</td>
+                                <td>6 000–8 000 шагов/день</td>
+                            </tr>
+                            <tr>
+                                <td><strong>1,55</strong></td>
+                                <td>Активные дни или 3–5 полноценных тренировок в неделю</td>
+                                <td>8 000–12 000 шагов/день</td>
+                            </tr>
+                            <tr>
+                                <td><strong>1,725</strong></td>
+                                <td>Тяжёлые силовые/кардио 6 раз в неделю или работа на ногах</td>
+                                <td>12 000–16 000 шагов/день</td>
+                            </tr>
+                            <tr>
+                                <td><strong>1,9</strong></td>
+                                <td>Подготовка к соревнованиям, 2 тренировки в день, тяжёлый физ. труд</td>
+                                <td>От 16 000 шагов/день</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 id="macros-table">3. Оптимальное распределение БЖУ по целям</h2>
+                <p>
+                    Одна и та же калорийность даёт разное качество тела в зависимости от доли белка, жиров и углеводов. При похудении повышенный белок помогает сохранить мышцы и дольше чувствовать сытость, а достаточное количество жиров поддерживает гормональный фон и здоровье кожи.
+                </p>
+                <div class="cookie-table-wrap">
+                    <table class="cookie-table">
+                        <thead>
+                            <tr>
+                                <th>Цель</th>
+                                <th>Калории от TDEE</th>
+                                <th>Белки (г/кг)</th>
+                                <th>Жиры</th>
+                                <th>Углеводы</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Похудение (комфортное)</strong></td>
+                                <td>−15%</td>
+                                <td>1,75–1,85 г/кг</td>
+                                <td>22–30% от калорий</td>
+                                <td>Остаток (не ниже 60 г)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Поддержание формы</strong></td>
+                                <td>0%</td>
+                                <td>1,5–1,7 г/кг</td>
+                                <td>22–30% от калорий</td>
+                                <td>Остаток калорий</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Набор мышечной массы</strong></td>
+                                <td>+10–15%</td>
+                                <td>1,8–2,0 г/кг</td>
+                                <td>22–28% от калорий</td>
+                                <td>Повышенная доля на энергию</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 id="adjust">4. Почему формула — это старт, и как скорректировать норму через 2 недели</h2>
+                <p>
+                    Ни один калькулятор калорий не учитывает точную скорость вашего метаболизма, качество сна, уровень стресса и повседневную подвижность (NEAT). Погрешность любой формулы составляет ±10–15%. Поэтому используйте полученную цифру как стартовую гипотезу:
+                </p>
+                <ol>
+                    <li><strong>Придерживайтесь нормы 14 дней</strong> и взвешивайтесь утром натощак 3–4 раза в неделю, сравнивая среднее значение (а не отдельный день — вода колеблется на ±1 кг).</li>
+                    <li><strong>Если худеете слишком быстро</strong> (&gt;1% веса тела в неделю) или постоянно чувствуете сильную усталость — добавьте 100–150 ккал за счёт углеводов.</li>
+                    <li><strong>Если вес стоит 2–3 недели подряд</strong> при честном учёте еды (включая масло для жарки, соусы и перекусы) — уменьшите норму на 100–150 ккал или добавьте 2 000 шагов в день.</li>
+                    <li><strong>Дополните весы замерами и оценкой тела:</strong> на странице <a href="body-analysis-telegram.html">калькулятора процента жира и оценки по фото</a> можно проверить реальную композицию тела, а не только общую цифру на весах.</li>
+                </ol>
+
+                <figure class="article-figure">
+                    <picture>
+                        <source srcset="assets/images/nutrition-scanner.webp" type="image/webp">
+                        <img src="assets/images/nutrition-scanner.png" alt="Сканер еды в Telegram-боте FitnessAI для расчёта калорий и БЖУ по фото" width="1200" height="896" loading="lazy">
+                    </picture>
+                    <figcaption>После расчёта нормы калорий и КБЖУ отправляйте фото блюд в @FitnessPlusAI_Bot — нейросеть автоматически оценит порцию и запишет КБЖУ в дневник питания.</figcaption>
+                </figure>
+
+                <h2 id="track-telegram">5. Как соблюдать КБЖУ без ручного поиска продуктов</h2>
+                <p>
+                    Самый сложный этап после расчёта — не сама математика, а ежедневный учёт. В <span class="bot-name" data-bot="@FitnessPlusAI_Bot" title="Нажмите, чтобы скопировать">@FitnessPlusAI_Bot</span> в Telegram это работает без установки отдельных приложений:
+                </p>
+                <ul>
+                    <li><strong>Готовый план под вашу норму:</strong> выберите цель и получите <a href="weight-loss-bot.html">план питания для похудения</a> или комбинированную программу (бесплатно на 7 дней, в Premium — на 30 дней).</li>
+                    <li><strong>Удобный <a href="food-diary.html">дневник питания</a>:</strong> записывайте приёмы пищи текстом в чате или через команду <code>/meal</code> — благодаря Smart Quota такие записи не тратят дневной лимит диалога.</li>
+                    <li><strong><a href="calories-by-photo.html">Подсчёт калорий по фото еды</a>:</strong> сфотографируйте тарелку и получите ориентировочные калории и БЖУ за 10 секунд (в Premium — безлимитно, плюс сводка за 7 дней).</li>
+                </ul>
+
+                <h2 id="faq-calc">6. Частые вопросы о расчёте калорий</h2>
+                <div class="article-faq">
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Какая формула используется в калькуляторе калорий?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>В расчёте используется формула Миффлина–Сан Жеора для определения базового обмена веществ (BMR). Затем результат умножается на коэффициент физической активности (TDEE) и корректируется под выбранную цель.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Какой дефицит калорий безопасен для похудения?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Оптимальный дефицит — 10–20% от нормы поддержания (примерно −0,3…0,7 кг в неделю). Калькулятор дополнительно удерживает безопасный минимум: не ниже 1 500 ккал/день для мужчин и 1 200 ккал/день для женщин.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Нужно ли учитывать калории, сожжённые на тренировке, отдельно?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Нет. Если вы уже выбрали коэффициент активности с учётом ваших тренировок (1,375 или 1,55), они заложены в расчёт. Повторно «доедать» цифры со смарт-часов — частая причина отсутствия результата при похудении.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Как проверить точность расчёта на практике?</span>
+                            <svg class="faq__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Фиксируйте еду в дневнике питания 14 дней подряд и отслеживайте средний вес за неделю. При отклонении тренда от цели просто сдвиньте дневную калорийность на ±100–150 ккал.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    <h4>Важно о здоровье</h4>
+                    <p>Расчёт носит информационный характер и подходит для здоровых взрослых людей. При хронических заболеваниях, беременности, лактации или нарушениях пищевого поведения проконсультируйтесь с врачом.</p>
+                </div>
+
+                <div class="article-cta-box">
+                    <h3>Превратите расчёт КБЖУ в готовое меню и дневник в Telegram</h3>
+                    <p>Откройте @FitnessPlusAI_Bot — получите бесплатный план питания на 7 дней, записывайте еду текстом или считайте калории по фото. Пробный Premium на 3 дня — 100 ₽ без автосписания (карта РФ/СБП на pay.brivax.ru или Stars в боте).</p>
+                    <div class="article-cta-box__actions">
+                        <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_calc" class="btn btn--white" target="_blank" rel="noopener">Открыть FitnessAI в Telegram</a>
+                        <a href="weight-loss-bot.html" class="btn btn--outline-white">План питания для похудения</a>
+                    </div>
+                </div>
+
+                <div class="article-related">
+                    <h2>Читайте также</h2>
+                    <div class="article-related__list">
+                        <a href="calories-by-photo.html" class="article-related__item">
+                            <strong>Подсчёт калорий по фото еды онлайн</strong>
+                            <span>ИИ счётчик калорий и БЖУ по фотографии блюда прямо в Telegram.</span>
+                        </a>
+                        <a href="food-diary.html" class="article-related__item">
+                            <strong>Дневник питания для похудения бесплатно</strong>
+                            <span>Как фиксировать приёмы пищи за 10 секунд в чате и видеть сводку за 7 дней.</span>
+                        </a>
+                        <a href="weight-loss-bot.html" class="article-related__item">
+                            <strong>План питания для похудения на неделю</strong>
+                            <span>Готовое меню для женщин и мужчин с примерами на 1 600–2 000 ккал.</span>
+                        </a>
+                        <a href="body-analysis-telegram.html" class="article-related__item">
+                            <strong>Калькулятор % жира и оценка по фото</strong>
+                            <span>Точный разбор композиции тела, осанки и прогноз фигуры на 90 дней.</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <img src="assets/images/logo.svg" alt="Логотип FitnessAI Bot" width="32" height="32">
+                        <span>FitnessAI Bot</span>
+                    </div>
+                    <p class="footer__description">
+                        Онлайн тренер по фитнесу с ИИ в Telegram: программа тренировок, калькулятор и дневник КБЖУ, калории по фото.
+                    </p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h3 class="footer__title">Материалы</h3>
+                        <span class="footer__link footer__link--current" aria-current="page">Калькулятор калорий и КБЖУ</span>
+                        <a href="calories-by-photo.html" class="footer__link">Калории по фото</a>
+                        <a href="food-diary.html" class="footer__link">Дневник питания</a>
+                        <a href="weight-loss-bot.html" class="footer__link">План питания для похудения</a>
+                        <a href="gym-workout-plan.html" class="footer__link">Тренировки в зале</a>
+                        <a href="home-workout-plan.html" class="footer__link">Тренировки дома</a>
+                        <a href="workout-diary.html" class="footer__link">Дневник тренировок</a>
+                        <a href="body-analysis-telegram.html" class="footer__link">Процент жира и фото</a>
+                    </div>
+                    <div class="footer__column">
+                        <h3 class="footer__title">Продукт и поддержка</h3>
+                        <a href="/#features" class="footer__link">Возможности</a>
+                        <a href="/#pricing" class="footer__link">Тарифы</a>
+                        <a href="subscription-and-payment.html" class="footer__link">Оплата и подписка</a>
+                        <a href="https://t.me/FitnessPlusAI_support_bot" class="footer__link" target="_blank" rel="noopener">Техподдержка</a>
+                        <a href="mailto:support@fitness-ai.ru" class="footer__link">Email</a>
+                    </div>
+                    <div class="footer__column">
+                        <h3 class="footer__title">Правовая информация</h3>
+                        <a href="privacy.html" class="footer__link">Политика конфиденциальности</a>
+                        <a href="terms.html" class="footer__link">Условия использования</a>
+                        <a href="cookies.html" class="footer__link">Политика cookies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2026 FitnessAI Bot. Все права защищены.</p>
+                <div class="footer__social">
+                    <a href="https://t.me/FitnessPlusAI_Bot?start=from_fitai_calc" class="footer__social-link" target="_blank" rel="noopener" aria-label="Telegram FitnessAI Bot">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16l-1.61 7.59c-.12.54-.44.68-.9.42l-2.49-1.84-1.2 1.16c-.13.13-.24.24-.49.24l.18-2.56 4.63-4.18c.2-.18-.04-.28-.31-.1l-5.72 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.63-3.71c.45-.17.84.1.7.8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
