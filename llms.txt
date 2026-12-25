@@ -51,7 +51,7 @@ FitnessAI — фитнес-бот в Telegram (@FitnessPlusAI_Bot). Строит
 
 - Бот: https://t.me/FitnessPlusAI_Bot
 - BodyMetrics: https://t.me/BodyMetrics_bot
-- Сайт BodyMetrics (оценка фигуры по фото ИИ и % жира): https://body-metrics.ru/
+- Сайт BodyMetrics (оценка фигуры по фото ИИ и % жира, приватный демо-разбор прямо на сайте): https://body-metrics.ru/
 - Оценка внешности по фото нейросетью (разбор образа): https://body-metrics.ru/ocenka-vneshnosti-po-foto/
 - Поддержка: https://t.me/FitnessPlusAI_support_bot
 - Email: support@fitness-ai.ru
