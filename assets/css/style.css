@@ -1345,6 +1345,22 @@ a { color: inherit; }
     margin-bottom: var(--sp-md);
 }
 .footer__description { color: rgba(255, 255, 255, 0.65); max-width: 22rem; }
+.footer__badge {
+    display: inline-block;
+    margin-top: var(--sp-md);
+    opacity: 0.92;
+    transition: opacity .2s ease, transform .2s ease;
+}
+.footer__badge:hover {
+    opacity: 1;
+    transform: translateY(-1px);
+}
+.footer__badge img {
+    display: block;
+    height: 40px;
+    width: auto;
+    filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.28));
+}
 .footer__links {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
